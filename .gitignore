@@ -1,0 +1,4 @@
+.env
+__pycache__/
+memoria/vistos.json
+memoria/log.md
